@@ -1,35 +1,35 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.dsp</groupId>
-  <artifactId>youdatax-dsp-negotiation-lib-http-api</artifactId>
-  <version>0.0.3.0</version>
+  <artifactId>youdatax-dsp-core-negotiation-lib-http-api</artifactId>
+  <version>0.0.4.0</version>
   <name>yospace-dsp-negotiation-http-api-lib</name>
   <description>yospace-dsp-negotiation-http-api-lib</description>
   
   <dependencies>
 <!--    api(project(":data-protocols:dsp:dsp-spi"))-->
       <dependency>
-        <groupId>com.yospace.dsp</groupId>
-        <artifactId>yospace-dsp-core-spi</artifactId>
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.dsp</groupId>
+        <artifactId>youdatax-dsp-core-spi</artifactId>
+        <version>0.0.4.0</version>
       </dependency>
 <!--    api(project(":data-protocols:dsp:dsp-http-spi"))-->
       <dependency>
-        <groupId>com.yospace.dsp</groupId>
-        <artifactId>yospace-dsp-core-spi-http</artifactId>
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.dsp</groupId>
+        <artifactId>youdatax-dsp-core-spi-http</artifactId>
+        <version>0.0.4.0</version>
       </dependency>    
 <!--    api(project(":spi:common:json-ld-spi"))-->
       <dependency>
-        <groupId>org.eclipse.edc</groupId>
-        <artifactId>json-ld-spi</artifactId>
-        <version>0.18.0</version>
+        <groupId>org.youdatax.core</groupId>
+        <artifactId>youdatax-core-spi-json-ld</artifactId>
+        <version>0.0.3.0</version>
       </dependency>    
 <!--    api(project(":spi:common:participant-context-single-spi"))-->
       <dependency>
-        <groupId>com.yospace.participantcontext</groupId>
-        <artifactId>yospace-participant-context-spi-single</artifactId>
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.participant</groupId>
+        <artifactId>youdatax-participant-context-spi-single</artifactId>
+        <version>0.0.4.0</version>
       </dependency>    
 <!--restAssured = { module = "io.rest-assured:rest-assured", version.ref = "restAssured" }-->
       <dependency>
