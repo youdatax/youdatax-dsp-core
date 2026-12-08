@@ -38,13 +38,13 @@
        <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-json-ld</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>   
 <!--    api(project(":spi:common:participant-context-single-spi"))-->
       <dependency>
         <groupId>org.youdatax.participant</groupId>
         <artifactId>youdatax-participant-context-spi-single</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
 <!--jakarta-rsApi = { module = "jakarta.ws.rs:jakarta.ws.rs-api", version.ref = "rsApi" }-->
        <dependency>
