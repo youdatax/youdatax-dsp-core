@@ -1,8 +1,8 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.dsp</groupId>
-  <artifactId>youdatax-dsp-transfer-process-lib-http-api</artifactId>
-  <version>0.0.4-SNAPSHOT</version>
+  <artifactId>youdatax-dsp-core-transfer-lib-http-api</artifactId>
+  <version>0.1.5-SNAPSHOT</version>
   <name>yospace-dsp-transfer-process-http-api-lib</name>
   <description>yospace-dsp-transfer-process-http-api-lib</description>
   
@@ -10,14 +10,14 @@
 <!--    api(project(":data-protocols:dsp:dsp-spi"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
-        <artifactId>youdatax-dsp-core-spi</artifactId>
-        <version>0.0.4-SNAPSHOT</version>
+        <artifactId>youdatax-dsp-core-spi-common</artifactId>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    api(project(":data-protocols:dsp:dsp-http-spi"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
         <artifactId>youdatax-dsp-core-spi-http</artifactId>
-        <version>0.0.4-SNAPSHOT</version>
+        <version>0.1.5.0</version>
       </dependency>    
  <!--   api(project(":spi:common:json-ld-spi"))-->
       <dependency>
